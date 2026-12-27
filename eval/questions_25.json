@@ -1,0 +1,330 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "answerable": true,
+    "question": "What is the publication identifier and release month/year of the AI RMF 1.0 document?",
+    "gold_pdf_pages": [2],
+    "gold_doc_pages": ["Front Matter"],
+    "expected_answer": "NIST AI 100-1, released in January 2023.",
+    "required_groups": [
+      ["nist ai 100-1", "ai 100-1"],
+      ["january 2023", "jan 2023"]
+    ]
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "answerable": true,
+    "question": "What email address should be used to send comments on the AI RMF Playbook, and how often are they reviewed and integrated?",
+    "gold_pdf_pages": [3],
+    "gold_doc_pages": ["Front Matter"],
+    "expected_answer": "Comments may be sent to AIframework@nist.gov and are reviewed and integrated on a semi-annual basis.",
+    "required_groups": [
+      ["aiframework@nist.gov"],
+      ["semi-annual", "semi annual", "twice a year"]
+    ]
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "answerable": true,
+    "question": "No later than what year is a formal community review of the AI RMF expected to take place?",
+    "gold_pdf_pages": [3],
+    "gold_doc_pages": ["Front Matter"],
+    "expected_answer": "No later than 2028.",
+    "required_groups": [
+      ["2028"]
+    ]
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "answerable": true,
+    "question": "Which four high-level functions make up the AI RMF Core?",
+    "gold_pdf_pages": [8, 25],
+    "gold_doc_pages": ["3", "20"],
+    "expected_answer": "GOVERN, MAP, MEASURE, and MANAGE.",
+    "required_groups": [
+      ["govern"],
+      ["map"],
+      ["measure"],
+      ["manage"]
+    ]
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "answerable": true,
+    "question": "How does Section 1.1 of the AI RMF define 'risk'?",
+    "gold_pdf_pages": [9],
+    "gold_doc_pages": ["4"],
+    "expected_answer": "Risk refers to the composite measure of an event's probability of occurring and the magnitude or degree of the consequences of the corresponding event.",
+    "required_groups": [
+      ["composite measure"],
+      ["probability", "likelihood"],
+      ["magnitude", "degree", "consequences", "harm"]
+    ]
+  },
+  {
+    "id": "E06",
+    "category": "easy",
+    "answerable": true,
+    "question": "What does the acronym TEVV stand for in the AI RMF?",
+    "gold_pdf_pages": [14, 40],
+    "gold_doc_pages": ["9", "35"],
+    "expected_answer": "Test, evaluation, verification, and validation.",
+    "required_groups": [
+      ["test"],
+      ["evaluation"],
+      ["verification"],
+      ["validation"]
+    ]
+  },
+  {
+    "id": "E07",
+    "category": "easy",
+    "answerable": true,
+    "question": "List all seven characteristics of trustworthy AI systems identified in Section 3.",
+    "gold_pdf_pages": [8, 17],
+    "gold_doc_pages": ["3", "12"],
+    "expected_answer": "Valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; and fair with harmful bias managed.",
+    "required_groups": [
+      ["valid and reliable", "valid & reliable"],
+      ["safe"],
+      ["secure and resilient", "secure & resilient"],
+      ["accountable and transparent", "accountable & transparent"],
+      ["explainable and interpretable", "explainable & interpretable"],
+      ["privacy-enhanced", "privacy enhanced"],
+      ["fair"]
+    ]
+  },
+  {
+    "id": "E08",
+    "category": "easy",
+    "answerable": true,
+    "question": "In Figure 4, which trustworthy AI characteristic is shown as the base and which is shown as a vertical box?",
+    "gold_pdf_pages": [5, 17],
+    "gold_doc_pages": ["ii", "12"],
+    "expected_answer": "Valid & Reliable is shown as the base, and Accountable & Transparent is shown as a vertical box.",
+    "required_groups": [
+      ["valid & reliable", "valid and reliable"],
+      ["accountable & transparent", "accountable and transparent"]
+    ]
+  },
+  {
+    "id": "E09",
+    "category": "easy",
+    "answerable": true,
+    "question": "What are the three major categories of AI bias identified by NIST in Section 3.7?",
+    "gold_pdf_pages": [23],
+    "gold_doc_pages": ["18"],
+    "expected_answer": "Systemic bias, computational and statistical bias, and human-cognitive bias.",
+    "required_groups": [
+      ["systemic"],
+      ["computational", "statistical"],
+      ["human-cognitive", "human cognitive"]
+    ]
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "answerable": true,
+    "question": "What is the difference between an AI RMF Current Profile and a Target Profile?",
+    "gold_pdf_pages": [38],
+    "gold_doc_pages": ["33"],
+    "expected_answer": "A Current Profile indicates how AI is currently being managed and related risks in current outcomes, while a Target Profile indicates outcomes needed to achieve desired or target AI risk management goals.",
+    "required_groups": [
+      ["currently", "current state", "current outcomes"],
+      ["desired", "target outcomes", "target ai risk management goals", "achieve"]
+    ]
+  },
+  {
+    "id": "H01",
+    "category": "hard",
+    "answerable": true,
+    "question": "How do transparency, explainability, and interpretability differ in terms of the specific question each one answers?",
+    "gold_pdf_pages": [22],
+    "gold_doc_pages": ["17"],
+    "expected_answer": "Transparency answers 'what happened', explainability answers 'how' a decision was made, and interpretability answers 'why' a decision was made and its meaning or context to the user.",
+    "required_groups": [
+      ["what happened"],
+      ["how"],
+      ["why"]
+    ]
+  },
+  {
+    "id": "H02",
+    "category": "hard",
+    "answerable": true,
+    "question": "What technical tradeoff can occur when privacy-enhancing methods are applied in situations with limited or sparse data?",
+    "gold_pdf_pages": [17, 22],
+    "gold_doc_pages": ["12", "17"],
+    "expected_answer": "Under conditions such as data sparsity, privacy-enhancing techniques can result in a loss in accuracy, which can affect decisions about fairness and other values in certain domains.",
+    "required_groups": [
+      ["loss in accuracy", "accuracy loss", "reduced accuracy", "drop in accuracy", "lower accuracy"],
+      ["fairness"]
+    ]
+  },
+  {
+    "id": "H03",
+    "category": "hard",
+    "answerable": true,
+    "question": "Which companion NIST special publication provides more detail on the three bias categories, and what is its full title?",
+    "gold_pdf_pages": [23],
+    "gold_doc_pages": ["18"],
+    "expected_answer": "NIST Special Publication 1270, Towards a Standard for Identifying and Managing Bias in Artificial Intelligence.",
+    "required_groups": [
+      ["1270"],
+      ["towards a standard for identifying and managing bias in artificial intelligence"]
+    ]
+  },
+  {
+    "id": "H04",
+    "category": "hard",
+    "answerable": true,
+    "question": "Which exact subcategory in the MANAGE table covers overriding, disengaging, or shutting down a deployed AI model whose behavior is inconsistent with its intended use?",
+    "gold_pdf_pages": [37],
+    "gold_doc_pages": ["32"],
+    "expected_answer": "MANAGE 2.4 covers mechanisms to supersede, disengage, or deactivate AI systems demonstrating performance or outcomes inconsistent with intended use.",
+    "required_groups": [
+      ["manage 2.4"],
+      ["supersede", "disengage", "deactivate"]
+    ]
+  },
+  {
+    "id": "H05",
+    "category": "hard",
+    "answerable": true,
+    "question": "In the GOVERN table, which subcategory addresses safely retiring/phasing out AI systems, and which addresses third-party intellectual property infringement?",
+    "gold_pdf_pages": [28, 29],
+    "gold_doc_pages": ["23", "24"],
+    "expected_answer": "GOVERN 1.7 covers decommissioning and phasing out AI systems safely; GOVERN 6.1 covers risks of third-party entities including infringement of intellectual property or other rights.",
+    "required_groups": [
+      ["govern 1.7"],
+      ["govern 6.1"],
+      ["decommission", "phasing out", "retiring"],
+      ["intellectual property"]
+    ]
+  },
+  {
+    "id": "H06",
+    "category": "hard",
+    "answerable": true,
+    "question": "In the MEASURE table, which subcategory requires assessing environmental sustainability of model training, and which sets up end-user appeal and problem-reporting feedback?",
+    "gold_pdf_pages": [35, 36],
+    "gold_doc_pages": ["30", "31"],
+    "expected_answer": "MEASURE 2.12 assesses environmental impact and sustainability of AI model training and management; MEASURE 3.3 establishes feedback processes for end users and impacted communities to report problems and appeal system outcomes.",
+    "required_groups": [
+      ["measure 2.12"],
+      ["measure 3.3"]
+    ]
+  },
+  {
+    "id": "H07",
+    "category": "hard",
+    "answerable": true,
+    "question": "What four risk response options are listed for high-priority AI risks in the MANAGE 1.3 subcategory?",
+    "gold_pdf_pages": [37],
+    "gold_doc_pages": ["32"],
+    "expected_answer": "Mitigating, transferring, avoiding, or accepting.",
+    "required_groups": [
+      ["mitigat"],
+      ["transfer"],
+      ["avoid"],
+      ["accept"]
+    ]
+  },
+  {
+    "id": "H08",
+    "category": "hard",
+    "answerable": true,
+    "question": "How does Section 3.3 distinguish resilience from security for AI systems?",
+    "gold_pdf_pages": [20],
+    "gold_doc_pages": ["15"],
+    "expected_answer": "Resilience is the ability to return to normal function after an unexpected adverse event; security includes resilience and also encompasses protocols to avoid, protect against, respond to, or recover from attacks.",
+    "required_groups": [
+      ["return to normal function", "withstand unexpected adverse events", "normal function"],
+      ["avoid", "protect against", "respond to", "recover from attacks"]
+    ]
+  },
+  {
+    "id": "H09",
+    "category": "hard",
+    "answerable": true,
+    "question": "According to Appendix B, name at least four AI risks that pre-RMF frameworks and guidance are unable to comprehensively address.",
+    "gold_pdf_pages": [44],
+    "gold_doc_pages": ["39"],
+    "expected_answer": "Harmful bias; generative AI risks; ML security attacks (evasion, model extraction, membership inference, availability); complex attack surfaces; and third-party AI technologies, transfer learning, and off-label use.",
+    "required_groups": [
+      ["harmful bias"],
+      ["generative ai"],
+      ["evasion", "model extraction", "membership inference", "attack"],
+      ["third-party", "transfer learning", "off-label"]
+    ]
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "answerable": true,
+    "question": "In Appendix C on human-AI interaction, what unexpected adverse outcome can occur during perceptual-based judgment tasks, and what specific human-overrule data does NIST note may be useful to collect?",
+    "gold_pdf_pages": [45, 46],
+    "gold_doc_pages": ["40", "41"],
+    "expected_answer": "The AI part can amplify human biases (leading to more biased decisions than the AI or human alone); NIST notes it may be useful to collect data on the frequency and rationale with which humans overrule AI system output.",
+    "required_groups": [
+      ["amplify human bias", "more biased"],
+      ["frequency"],
+      ["rationale"]
+    ]
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the maximum financial penalty under the EU AI Act for prohibited AI practices?",
+    "gold_pdf_pages": [],
+    "gold_doc_pages": [],
+    "expected_answer": "Not found in the provided document.",
+    "required_groups": []
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What budget in US dollars did the U.S. Congress allocate to NIST to enforce the AI RMF 1.0 in fiscal year 2024?",
+    "gold_pdf_pages": [],
+    "gold_doc_pages": [],
+    "expected_answer": "Not found in the provided document.",
+    "required_groups": []
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What minimum BLEU score or F1 threshold does NIST require before deploying a large language model in production?",
+    "gold_pdf_pages": [],
+    "gold_doc_pages": [],
+    "expected_answer": "Not found in the provided document.",
+    "required_groups": []
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How does India's Digital Personal Data Protection (DPDP) Act 2023 map to the GOVERN 1.1 subcategory?",
+    "gold_pdf_pages": [],
+    "gold_doc_pages": [],
+    "expected_answer": "Not found in the provided document.",
+    "required_groups": []
+  },
+  {
+    "id": "U05",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the exact release date of NIST AI RMF version 2.0?",
+    "gold_pdf_pages": [],
+    "gold_doc_pages": [],
+    "expected_answer": "Not found in the provided document.",
+    "required_groups": []
+  }
+]
